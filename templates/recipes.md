@@ -271,10 +271,10 @@ Glass pill chrome at canvas corners. Used as a recurring brand voice across comp
 ```
 
 ```html
-<!-- Required: ROBOLABS pill bottom-left (every composition) -->
+<!-- Required: AFAQY pill bottom-left (every composition) -->
 <div class="deco-pill bl clip" data-start="0.3" data-duration="29.6" data-track-index="7">
   <span class="hex" style="background:#ff6b1a;"></span>
-  <span><b>ROBO</b><span style="font-weight:300;color:rgba(255,255,255,0.6)">LABS</span></span>
+  <span><b>AFAQY</b><span style="font-weight:300;color:rgba(255,255,255,0.6)">CO</span></span>
 </div>
 ```
 
@@ -331,7 +331,7 @@ globe "floats" on whatever is behind it. Black-keyed.
 
 ---
 
-## 10 · Pixel-art agent icons (RoboNuggets sidebar style)
+## 10 · Pixel-art agent icons (هاشم / شركة أفاقي (Afaqy) sidebar style)
 
 ```js
 const AGENTS = [
@@ -374,12 +374,12 @@ Parameterise once, emit N files.
 ```python
 # gen_modules.py — run with `python gen_modules.py`
 import os
-PROJ = r"<your-project-path>\ROBO\shared\projects\YOUR-PROJECT\compositions"
+PROJ = r"<your-project-path>\AFAQY\shared\projects\YOUR-PROJECT\compositions"
 
 modules = [
     {
         "id": "m1", "num": "M1", "section": "ANATOMY",
-        "color": "#8b5cf6", "agent": "ROBO", "letter": "R",
+        "color": "#8b5cf6", "agent": "AFAQY", "letter": "R",
         "title": "The <em>Anatomy</em> of an AI Agent",
         "purpose": "Tools change weekly. The mental model doesn't.",
         "topics": [

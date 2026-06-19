@@ -1,6 +1,6 @@
 <!doctype html>
 <!--
-  Hyperframes composition starter — RoboNuggets / master-slides design system
+  Hyperframes composition starter — هاشم / شركة أفاقي (Afaqy) / master-slides design system
 
   HOW TO USE:
   1. Run `npx hyperframes@latest init [project-name]` to scaffold the project files
@@ -11,7 +11,7 @@
   6. Run `npx hyperframes@latest preview` and open the URL printed
   7. When happy, render: `npx hyperframes@latest render -o output.mp4 --fps 30`
 
-  RULES (MUST FOLLOW — see hyperframes-helper SKILL.md for full list):
+  RULES (MUST FOLLOW — see Animation vid SKILL.md for full list):
   - Every timed element needs class="clip" + data-start + data-duration + data-track-index
   - GSAP must NOT animate the .clip element directly — only its inner content
   - Each visually-overlapping element gets its own data-track-index
@@ -32,7 +32,7 @@
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
     <style>
       /* =====================================================
-         RoboNuggets design tokens (LOCKED — from DESIGN.md)
+         هاشم / شركة أفاقي (Afaqy) design tokens (LOCKED — from DESIGN.md)
          ===================================================== */
       :root {
         --bg: #000;
@@ -44,7 +44,7 @@
         --text-paper: #f1ece0;
         --text-dim: #888;
         --muted: #9aa0b0;
-        --accent: #ff6b1a;   /* primary RoboNuggets orange */
+        --accent: #ff6b1a;   /* primary هاشم / شركة أفاقي (Afaqy) orange */
         --teal: #50e3c2;
         --amber: #f5a623;
         --violet: #8b5cf6;
@@ -81,8 +81,8 @@
         border: 1px solid var(--border); border-radius: 100px;
       }
       .watermark .hex { width: 22px; height: 22px; }
-      .watermark .ROBO { color: var(--text); font-weight: 800; }
-      .watermark .LABS { color: var(--text-dim); font-weight: 300; }
+      .watermark .AFAQY { color: var(--text); font-weight: 800; }
+      .watermark .CO { color: var(--text-dim); font-weight: 300; }
 
       /* =====================================================
          Scene base (full-screen scenes)
@@ -212,7 +212,7 @@
             <p class="outro-quote">
               "A closing line with a <span class="hl">key word</span> emphasized."
             </p>
-            <p class="outro-attr">RoboNuggets · Project Tag</p>
+            <p class="outro-attr">هاشم / شركة أفاقي (Afaqy) · Project Tag</p>
           </div>
         </div>
       </div>
@@ -228,7 +228,7 @@
         <svg class="hex" viewBox="0 0 100 100">
           <polygon points="50,5 93,28 93,72 50,95 7,72 7,28" fill="#ff6b1a" />
         </svg>
-        <span><span class="ROBO">ROBO</span><span class="LABS">LABS</span></span>
+        <span><span class="AFAQY">AFAQY</span><span class="CO">CO</span></span>
       </div>
     </div>
 

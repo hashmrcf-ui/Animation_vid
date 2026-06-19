@@ -1,10 +1,10 @@
-# CLAUDE.md — Hyperframes Helper Kit
+# CLAUDE.md — Animation Vid Kit
 
 This repo is a Claude Code skill kit for [Hyperframes](https://github.com/heygen-com/hyperframes), an open-source HTML-to-MP4 video composition framework.
 
 ## Quick start for Claude Code
 
-The skill lives at `.claude/skills/hyperframes-helper/SKILL.md`. Read it first — it covers three levels of effort (website-to-video, storyboards, fully guided videos) plus all the lint gotchas, multi-clip cut-editing patterns, and copy-paste recipes.
+The skill lives at `.claude/skills/Animation vid/SKILL.md`. Read it first — it covers three levels of effort (website-to-video, storyboards, fully guided videos) plus all the lint gotchas, multi-clip cut-editing patterns, and copy-paste recipes.
 
 When the user asks for a Hyperframes video, motion graphics for a recording, or anything that mentions HTML-to-MP4, invoke the skill before doing anything else.
 

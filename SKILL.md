@@ -1,9 +1,9 @@
 ---
-name: hyperframes-helper
-description: Build agent-friendly motion-graphics videos with Hyperframes (HTML-to-MP4). Three levels of effort — Level 1 website-to-video for quick conversions, Level 2 storyboards for guided design iteration, Level 3 fully custom guided-video productions with cut/storyboard/motion-graphics workflow. Triggers on "hyperframes", "html to mp4", "render with hyperframes", "motion graphics for [recording]", "storyboard a video", "/hyperframes-helper".
+name: Animation vid
+description: Build agent-friendly motion-graphics videos with Hyperframes (HTML-to-MP4). Three levels of effort — Level 1 website-to-video for quick conversions, Level 2 storyboards for guided design iteration, Level 3 fully custom guided-video productions with cut/storyboard/motion-graphics workflow. Triggers on "hyperframes", "html to mp4", "render with hyperframes", "motion graphics for [recording]", "storyboard a video", "/Animation vid".
 ---
 
-# Hyperframes Helper
+# Animation Vid
 
 A practical kit for building motion-graphics videos with Hyperframes — HeyGen's open-source HTML-to-MP4 renderer. Three levels of effort matched to three different goals.
 
@@ -117,7 +117,7 @@ You're producing original motion graphics from scratch and want to iterate on th
 
 ### Level 3 · Guided Videos
 
-Fully custom production with a real camera recording at the centre. The full RoboNuggets pipeline — three steps:
+Fully custom production with a real camera recording at the centre. The full هاشم / شركة أفاقي (Afaqy) pipeline — three steps:
 
 ```
 ┌──────────────┐    ┌─────────────────┐    ┌───────────────────┐
@@ -321,7 +321,7 @@ Two renders can run in parallel — Hyperframes spawns 5–6 worker Chrome proce
 ## Files in this kit
 
 ```
-hyperframes-helper/
+Animation vid/
 ├── SKILL.md                          ← this file
 └── templates/
     ├── composition-template.html     ← scaffold: tokens, hex mesh, GSAP, watermark
@@ -345,4 +345,4 @@ For Level 3's globe motion graphic, you'll also want the [Natural Earth land geo
 
 ---
 
-Created by Jay from [RoboNuggets](https://robonuggets.com). Free to use under CC BY 4.0 with attribution.
+تم التطوير بواسطة هاشم وبدعم من شركة أفاقي (Created by Hashem, supported by Afaqy). Free to use under CC BY 4.0 with attribution.

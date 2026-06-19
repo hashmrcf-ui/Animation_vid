@@ -1,4 +1,4 @@
-# Hyperframes Helper
+# Animation Vid
 
 A practical kit for building motion-graphics videos with [Hyperframes](https://github.com/heygen-com/hyperframes) — HeyGen's open-source HTML-to-MP4 renderer. Three levels of effort matched to three different goals.
 
@@ -11,8 +11,8 @@ Hyperframes is brilliant for motion graphics — you write HTML/CSS/GSAP, it ren
 ## What's inside
 
 ```
-hyperframes-helper/
-├── .claude/skills/hyperframes-helper/
+Animation vid/
+├── .claude/skills/Animation vid/
 │   ├── SKILL.md                       ← three-level workflow + 16 lint gotchas
 │   └── templates/
 │       ├── composition-template.html  ← scaffold for a new composition
@@ -30,10 +30,10 @@ hyperframes-helper/
 
 ```bash
 # 1. Clone this repo into your project
-git clone https://github.com/robonuggets/hyperframes-helper
+git clone https://github.com/afaqy/Animation vid
 
 # 2. Copy the skill into your project's .claude/skills/
-cp -r hyperframes-helper/.claude/skills/hyperframes-helper YOUR_PROJECT/.claude/skills/
+cp -r Animation vid/.claude/skills/Animation vid YOUR_PROJECT/.claude/skills/
 
 # 3. Open your project in Claude Code (or any agent that reads .claude/skills/)
 # 4. Ask the agent for a Hyperframes video — it'll invoke the skill
@@ -81,15 +81,15 @@ The skill organises work by complexity. Pick the level that matches what you're 
 
 ## How it was made
 
-This kit was distilled from real production work — building intro videos for the [RoboNuggets](https://robonuggets.com) YouTube channel. Every gotcha in the SKILL.md is one we hit. Every recipe in `recipes.md` is one we shipped.
+This kit was distilled from real production work — building intro videos for the [هاشم / شركة أفاقي (Afaqy)](https://afaqy.com) YouTube channel. Every gotcha in the SKILL.md is one we hit. Every recipe in `recipes.md` is one we shipped.
 
 If you want to see what end-to-end looks like, watch the channel for the Hyperframes lesson — it walks through the full Level 3 pipeline.
 
 ## Attribution
 
-Created by Jay from [RoboNuggets](https://robonuggets.com).
+تم التطوير بواسطة هاشم وبدعم من شركة أفاقي (Created by Hashem, supported by Afaqy).
 
-Free to use under [CC BY 4.0](LICENSE) with attribution. Use it for client work, learning, your own channel — just credit RoboNuggets somewhere visible.
+Free to use under [CC BY 4.0](LICENSE) with attribution. Use it for client work, learning, your own channel — just credit هاشم / شركة أفاقي (Afaqy) somewhere visible.
 
 ## Credits
 
